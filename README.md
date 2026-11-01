@@ -11,7 +11,7 @@ Backend developer
 i've learning AI ML and making things with integration of AI on web .
 
 * 🌍  I'm based in India
-* 🖥️  See my portfolio at [Click for Portfolio](http://https://dhruv-soni-portfolio-lemon.vercel.app/)
+* 🖥️  See my portfolio at [Click for Portfolio](https://www.dhruvs.live/)
 * ✉️  You can contact me at [dhruvsoni930@gmail,com](mailto:dhruvsoni930@gmail,com)
 * 🧠  I'm currently learning AI ML
 * 👥  I'm looking to collaborate on Web , App , AI integration - projects
