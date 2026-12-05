@@ -1,0 +1,1 @@
+Technology icons: [Devicon](https://github.com/devicons/devicon), MIT license. See icons/LICENSE. Brand names and logos belong to their respective owners. Express dark variant adapts the fill for contrast. Header and footer are custom SVG graphics for Dhruv Soni.
