@@ -1,22 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
-<title id="title">Dhruv Soni — Full-stack developer</title><desc id="desc">From first idea to final deployment. An animated illustration connects interface, logic and data layers.</desc>
-<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#343a35"/></pattern><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6ecad"/><stop offset="1" stop-color="#65775a"/></linearGradient></defs>
-<style>.sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:'Courier New',monospace}.flow{stroke-dasharray:7 15;animation:flow 8s linear infinite}.pulse{animation:pulse 6s ease-in-out infinite}.float{animation:float 9s ease-in-out infinite}@keyframes flow{to{stroke-dashoffset:-132}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}@media(prefers-reduced-motion:reduce){.flow,.pulse,.float{animation:none}}</style>
-<rect width="1200" height="470" rx="20" fill="#141917"/><rect x="710" y="24" width="466" height="422" fill="url(#grid)"/>
-<path d="M48 76H1152" stroke="#343b34"/><circle cx="56" cy="46" r="5" fill="#d6ecad"/>
-<text x="75" y="51" class="mono" font-size="15" letter-spacing="2" fill="#dce3d6">DHRUV SONI / DEVELOPER</text>
-<text x="1152" y="51" text-anchor="end" class="mono" font-size="14" letter-spacing="2" fill="#aeb9a8">BASED IN INDIA</text>
-<text x="48" y="145" class="mono" font-size="16" letter-spacing="3" fill="#c5dea0">DESIGN MINDED. PRODUCT FOCUSED.</text>
-<text x="43" y="242" class="sans" font-size="88" font-weight="700" letter-spacing="-5" fill="#f1f0e8">Dhruv Soni<tspan fill="#d6ecad">.</tspan></text>
-<text x="48" y="298" class="sans" font-size="29" fill="#e3e5dc">From first idea to final deployment.</text>
-<text x="48" y="338" class="sans" font-size="20" fill="#aab5a6">Thoughtful interfaces. Connected systems.</text>
-<path d="M48 391H668" stroke="#343b34"/><text x="48" y="427" class="mono" font-size="14" letter-spacing="1.5" fill="#dce3d6">FULL-STACK DEVELOPMENT</text><text x="668" y="427" text-anchor="end" class="mono" font-size="14" fill="#aab5a6">WEB / APPS / AI</text>
-<g class="float">
-<path d="M938 145V365" stroke="#6f805f" stroke-width="2"/><path class="flow" d="M938 145V365" stroke="#d6ecad" stroke-width="3"/>
-<path d="M767 304 938 248 1109 304 938 360Z" fill="#1b241e" stroke="#52614a"/><path d="M767 304V324L938 380 1109 324V304" fill="none" stroke="#52614a"/>
-<path d="M767 235 938 179 1109 235 938 291Z" fill="#202c23" stroke="#7c9069"/><path d="M767 235V255L938 311 1109 255V235" fill="none" stroke="#7c9069"/>
-<path d="M767 166 938 110 1109 166 938 222Z" fill="#2b3729" stroke="url(#edge)" stroke-width="2"/><path d="M767 166V186L938 242 1109 186V166" fill="none" stroke="#a2b687"/>
-<path d="M811 166 938 125 1065 166 938 207Z" fill="none" stroke="#5b6c4f"/>
-<path d="M903 153 876 166 903 179M973 153 1000 166 973 179M945 146 931 186" fill="none" stroke="#e2edce" stroke-width="3"/>
-<circle class="pulse" cx="938" cy="222" r="5" fill="#e2efcb"/><circle class="pulse" cx="938" cy="291" r="5" fill="#d6ecad"/><circle class="pulse" cx="938" cy="360" r="5" fill="#d6ecad"/>
-</g><text x="938" y="427" text-anchor="middle" class="mono" font-size="13" letter-spacing="2" fill="#aab5a6">INTERFACE / LOGIC / DATA</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+<title id="title">Dhruv Soni — Full-stack developer</title>
+<desc id="desc">Thoughtful software, from idea to deployment. Three gently floating layers represent interface, logic and data.</desc>
+<style>
+.sans{font-family:Arial,Helvetica,sans-serif}
+.mono{font-family:'Courier New',monospace}
+.layer-top{animation:float 7s ease-in-out infinite}
+.layer-mid{animation:float 7s ease-in-out -2.3s infinite}
+.layer-bottom{animation:float 7s ease-in-out -4.6s infinite}
+.trace{stroke-dasharray:90 640;animation:trace 14s linear infinite}
+.signal{stroke-dasharray:3 23;animation:signal 5s linear infinite}
+.status{animation:breathe 4s ease-in-out infinite}
+.bar{animation:slide 9s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes trace{to{stroke-dashoffset:-730}}
+@keyframes signal{to{stroke-dashoffset:-104}}
+@keyframes breathe{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes slide{0%,100%{transform:translateX(0)}50%{transform:translateX(155px)}}
+@media(prefers-reduced-motion:reduce){.layer-top,.layer-mid,.layer-bottom,.trace,.signal,.status,.bar{animation:none}}
+</style>
+<rect width="1200" height="350" rx="18" fill="#161b18"/>
+<circle class="status" cx="61" cy="66" r="4" fill="#d2e7af"/>
+<text x="77" y="71" class="mono" font-size="15" letter-spacing="2" fill="#bac5b5">FULL-STACK DEVELOPER</text>
+<text x="54" y="177" class="sans" font-size="88" font-weight="700" letter-spacing="-4" fill="#f3f1e9">Dhruv Soni<tspan fill="#d2e7af">.</tspan></text>
+<text x="58" y="229" class="sans" font-size="26" fill="#bdc7b7">Thoughtful software, from idea to deployment.</text>
+<path d="M58 283H388" stroke="#3d473b"/>
+<path class="bar" d="M58 283H118" stroke="#d2e7af" stroke-width="2"/>
+<text x="58" y="320" class="mono" font-size="13" letter-spacing="1.8" fill="#a1ad9b">BASED IN INDIA</text>
+<g fill="none" stroke-linejoin="round">
+<path d="M949 99V274" stroke="#44513d"/>
+<path class="signal" d="M949 99V274" stroke="#d2e7af" stroke-width="2"/>
+<g class="layer-bottom"><path d="M800 226 949 177 1098 226 949 275Z" fill="#1b231e" stroke="#52604b"/><path d="M800 226V238L949 287 1098 238V226" stroke="#384432"/></g>
+<g class="layer-mid"><path d="M800 167 949 118 1098 167 949 216Z" fill="#1e2820" stroke="#78886a"/><path d="M800 167V179L949 228 1098 179V167" stroke="#4c5b40"/></g>
+<g class="layer-top"><path d="M800 108 949 59 1098 108 949 157Z" fill="#273224" stroke="#92a77b"/><path d="M800 108V120L949 169 1098 120V108" stroke="#6e825b"/><path class="trace" d="M800 108 949 59 1098 108 949 157Z" stroke="#e0efca" stroke-width="2"/><path d="M918 95 894 108 918 121M980 95 1004 108 980 121M956 89 942 127" stroke="#dce9c9" stroke-width="2.5"/></g>
+</g></svg>
